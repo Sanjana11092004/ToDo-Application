@@ -5,7 +5,7 @@ Your sleek, modern personal task manager to keep your day organized in style. Wh
 ---
 
 ## 🚀 Live Demo
-_Coming soon!_
+(https://sanjanatodoapp.netlify.app/)
 
 ---
 
